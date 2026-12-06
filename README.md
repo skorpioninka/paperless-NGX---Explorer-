@@ -144,3 +144,35 @@ und steht in keiner offiziellen Verbindung zu Paperless-ngx.
 
 This is an independent project and is not 
 officially affiliated with Paperless-ngx.
+
+
+
+## ⚖️ Lizenz | License
+
+Copyright © 2026 – Paperless-ngx Explorer
+
+**Alle Rechte vorbehalten | All rights reserved.**
+
+Das Projekt befindet sich aktuell in der Entwicklung.
+Eine Softwarelizenz wurde noch nicht vergeben.
+Der Quellcode ist derzeit nicht öffentlich verfügbar.
+
+Die Lizenzbedingungen werden mit der späteren
+Veröffentlichung der Software bekannt gegeben.
+
+---
+
+The project is currently under development.
+No software license has been granted yet.
+The source code is currently not publicly available.
+
+License terms will be announced with the future
+release of the software.
+
+Paperless-ngx Explorer is an independent project
+and is not officially affiliated with Paperless-ngx.
+
+Third-party components remain subject to their
+respective licenses.
+
+
