@@ -18,6 +18,15 @@ features of Paperless-ngx – finally under one roof.
 
 **The best of both worlds!**
 
+## 📸 First impressions
+
+Discover a new way to organize and navigate 
+your documents with Paperless-ngx Explorer.
+
+![Paperless-ngx Explorer Preview 1](Bilder/IMG_5002.jpeg)
+
+![Paperless-ngx Explorer Preview 2](Bilder/IMG_5014.jpeg)
+
 ## 🚀 Key features
 
 - Classic folder and tree structure
@@ -32,10 +41,6 @@ features of Paperless-ngx – finally under one roof.
 Get a first look at Paperless-ngx Explorer in action!
 
 ▶️ **[Watch the video preview on Facebook](https://www.facebook.com/share/v/1E19GmuJx8/?)**
-
-## 📸 First impressions
-
-More screenshots and previews coming soon.
 
 ## 🛠️ Development status
 
@@ -62,5 +67,3 @@ and follow its development!
 
 This is an independent project and is not 
 officially affiliated with Paperless-ngx.
-
-
