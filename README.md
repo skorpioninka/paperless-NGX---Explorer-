@@ -1,2 +1,66 @@
-# paperless-NGX---Explorer-
-Paperless-ngx Explorer combines traditional “old-school” folder structures with modern digital document management. Familiar hierarchical folders and the powerful features of Paperless-ngx – finally under one roof. The best of both worlds!
+
+# 📂 Paperless-ngx Explorer
+
+### Old-school folders meet modern document management.
+
+![Status](https://img.shields.io/badge/Status-Under_Development-orange)
+![Release](https://img.shields.io/badge/Release-Coming_Soon-blue)
+![Paperless](https://img.shields.io/badge/Paperless--ngx-Integration-green)
+
+## 💡 The idea
+
+Paperless-ngx Explorer combines traditional 
+“old-school” folder structures with modern 
+digital document management.
+
+Familiar hierarchical folders and the powerful 
+features of Paperless-ngx – finally under one roof.
+
+**The best of both worlds!**
+
+## 🚀 Key features
+
+- Classic folder and tree structure
+- Intuitive file explorer interface
+- Visual management of storage paths
+- Easy document navigation
+- Integration with Paperless-ngx
+- Familiar folder-based workflow
+
+## 🎬 Exclusive video preview
+
+Get a first look at Paperless-ngx Explorer in action!
+
+▶️ **[Watch the video preview on Facebook](https://www.facebook.com/share/v/1E19GmuJx8/?)**
+
+## 📸 First impressions
+
+More screenshots and previews coming soon.
+
+## 🛠️ Development status
+
+Paperless-ngx Explorer is currently under active 
+development and testing.
+
+The source code is not publicly available yet.
+
+**Stay tuned for future updates!**
+
+## 💬 Feedback & ideas
+
+Interested in this project?
+
+Feel free to share your ideas, suggestions 
+and feedback.
+
+⭐ Star this repository to show your interest 
+and follow its development!
+
+---
+
+**Traditional organization. Modern technology. One solution.**
+
+This is an independent project and is not 
+officially affiliated with Paperless-ngx.
+
+
