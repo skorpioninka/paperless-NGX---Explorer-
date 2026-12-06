@@ -146,33 +146,45 @@ This is an independent project and is not
 officially affiliated with Paperless-ngx.
 
 
-
 ## ⚖️ Lizenz | License
 
-Copyright © 2026 – Paperless-ngx Explorer
+Copyright © 2026 Rüdiger Pörtner
+Paperless-ngx Explorer
 
 **Alle Rechte vorbehalten | All rights reserved.**
 
-Das Projekt befindet sich aktuell in der Entwicklung.
-Eine Softwarelizenz wurde noch nicht vergeben.
+### 🇩🇪 Deutsch
+
+Paperless-ngx Explorer ist eine eigenständig entwickelte
+Software, die ausschließlich über die offizielle REST-API
+mit Paperless-ngx kommuniziert.
+
+Das Projekt ist unabhängig und steht in keiner offiziellen
+Verbindung zu Paperless-ngx.
+
 Der Quellcode ist derzeit nicht öffentlich verfügbar.
 
-Die Lizenzbedingungen werden mit der späteren
-Veröffentlichung der Software bekannt gegeben.
+Die Lizenz- und Nutzungsbedingungen werden mit der
+offiziellen Veröffentlichung der Software bekannt gegeben.
 
----
+### 🇬🇧 English
 
-The project is currently under development.
-No software license has been granted yet.
+Paperless-ngx Explorer is independently developed software
+that communicates with Paperless-ngx exclusively through
+its official REST API.
+
+This is an independent project and is not officially
+affiliated with Paperless-ngx.
+
 The source code is currently not publicly available.
 
-License terms will be announced with the future
-release of the software.
-
-Paperless-ngx Explorer is an independent project
-and is not officially affiliated with Paperless-ngx.
+License terms and conditions of use will be announced
+with the official software release.
 
 Third-party components remain subject to their
 respective licenses.
+
+
+
 
 
