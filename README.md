@@ -67,3 +67,13 @@ and follow its development!
 
 This is an independent project and is not 
 officially affiliated with Paperless-ngx.
+
+## ❤️ Support the project
+
+If you like Paperless-ngx Explorer and want to support its further development, feel free to buy me a coffee!
+
+[![PayPal](https://img.shields.io/badge/PayPal-Support%20this%20project-FFC439?style=for-the-badge&logo=paypal&logoColor=003087)](https://paypal.me/ngx516)
+
+Every contribution is appreciated.
+Thank you for your support!
+
