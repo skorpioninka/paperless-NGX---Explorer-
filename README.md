@@ -4,8 +4,8 @@
 ### Old-school folders meet modern document management.
 ### Klassische Ordnerstrukturen treffen auf modernes Dokumentenmanagement.
 
-![Status](https://img.shields.io/badge/Status-Under_Development-orange)
-![Release](https://img.shields.io/badge/Release-Coming_Soon-blue)
+![Status](https://img.shields.io/badge/Status-Testversion-orange)
+![Release](https://img.shields.io/badge/Release-0.5.13--beta.1-blue)
 ![Paperless](https://img.shields.io/badge/Paperless--ngx-Integration-green)
 
 [🇩🇪 Deutsch](#-deutsch) | [🇬🇧 English](#-english)
@@ -35,6 +35,30 @@ Funktionen von Paperless-ngx – endlich unter einem Dach.
 - Einfache Navigation durch Dokumente
 - Integration in Paperless-ngx
 - Vertraute Arbeitsweise wie im Datei-Explorer
+
+### 📥 Jetzt herunterladen und testen
+
+**[Testversion 0.5.13-beta.1 öffnen](https://github.com/skorpioninka/paperless-NGX---Explorer-/releases/tag/v0.5.13-beta.1)** · [Installationsanleitung als PDF](https://github.com/skorpioninka/paperless-NGX---Explorer-/releases/download/v0.5.13-beta.1/INSTALLATION-DE.pdf)
+
+Neu: übersichtlicheres Menü, direkte Auswahl von Kacheln/Liste/Organigramm, Dateinamensvorlagen auch beim Erstellen neuer Ordner, Anzeige des tatsächlichen Dateinamens sowie Einzel- und ZIP-Downloads.
+
+Unter **Assets** findest du:
+
+- **Neuinstallation:** `paperless-explorer-0.5.13-beta.1-linux-amd64.run`
+- **Bestehenden Explorer aktualisieren:** `paperless-explorer-0.5.13-beta.1-ui-update.tar.gz`
+- Anleitung, Testbedingungen, Prüfsummen und Lizenzhinweise.
+
+Für einen Debian-LXC oder eine VM mit **Linux amd64**, root, systemd und vorhandenem Paperless-ngx. Paperless wird verbunden, nicht mitinstalliert. Die automatische GitHub-Auswahl „Source code“ ist kein Installer. Vor der Installation Anleitung und Testbedingungen lesen und die Prüfsumme kontrollieren.
+
+Nach dem Kopieren des Installers nach `/root` als root starten:
+
+```bash
+bash /root/paperless-explorer-0.5.13-beta.1-linux-amd64.run
+```
+
+Kostenlose private und betriebliche Erprobung nach Testbedingungen Fassung 1.0; produktiver Dauerbetrieb benötigt gesonderte Erlaubnis. Zunächst mit gesicherter Testinstanz erproben. Eine vollständige Neuinstallation dieser neuen Paketfassung auf Linux/Docker wurde hier noch nicht ausgeführt; lokale Browser-/Simulationstests und Paketprüfungen sind bestanden.
+
+**Versionszuordnung:** Paket 0.5.13-beta.1 · Oberfläche 0.5.13 · unveränderte kompilierte Backend-Basis 0.5.4. Die Backup-Erweiterung ist noch nicht enthalten.
 
 ### 🛠️ Entwicklungsstand
 
@@ -74,6 +98,18 @@ features of Paperless-ngx – finally under one roof.
 - Easy document navigation
 - Integration with Paperless-ngx
 - Familiar folder-based workflow
+
+### 📥 Download and try it
+
+**[Open test release 0.5.13-beta.1](https://github.com/skorpioninka/paperless-NGX---Explorer-/releases/tag/v0.5.13-beta.1)** · [Installation guide (German PDF)](https://github.com/skorpioninka/paperless-NGX---Explorer-/releases/download/v0.5.13-beta.1/INSTALLATION-DE.pdf)
+
+New: clearer contextual toolbar, direct tiles/list/organization-chart selection, filename templates for new and existing folders, actual filename display, and single/ZIP downloads.
+
+Under **Assets**, choose the **linux-amd64.run** installer for a new Debian LXC/VM, or the separate **ui-update.tar.gz** package for an existing Explorer. An existing Paperless-ngx instance is required. GitHub's automatic “Source code” archives are not installers. Read the guide and test terms and verify checksums first.
+
+Free private and business evaluation under test terms version 1.0; ongoing production use requires separate permission. Use a backed-up test instance first. Local browser/simulation and package checks passed; a complete installation of this new package on Linux/Docker has not been performed here.
+
+**Versions:** package 0.5.13-beta.1 · UI 0.5.13 · unchanged compiled backend 0.5.4. The planned backup extension is not included.
 
 ### 🛠️ Development status
 
@@ -164,8 +200,11 @@ Verbindung zu Paperless-ngx.
 
 Der Quellcode ist derzeit nicht öffentlich verfügbar.
 
-Die Lizenz- und Nutzungsbedingungen werden mit der
-offiziellen Veröffentlichung der Software bekannt gegeben.
+Für die veröffentlichte Testversion gelten die beigefügten
+[TESTBEDINGUNGEN.txt](https://github.com/skorpioninka/paperless-NGX---Explorer-/releases/download/v0.5.13-beta.1/TESTBEDINGUNGEN.txt), Fassung 1.0.
+Eigene Backend-Quellen werden nicht mitgeliefert. Browsermodule
+sind verschleiert, bleiben technisch einsehbar. Drittkomponenten
+behalten ihre jeweiligen Lizenzen.
 
 ### 🇬🇧 English
 
@@ -178,8 +217,10 @@ affiliated with Paperless-ngx.
 
 The source code is currently not publicly available.
 
-License terms and conditions of use will be announced
-with the official software release.
+The published test version is governed by the included
+[TESTBEDINGUNGEN.txt](https://github.com/skorpioninka/paperless-NGX---Explorer-/releases/download/v0.5.13-beta.1/TESTBEDINGUNGEN.txt), version 1.0 (German).
+Original proprietary backend sources are not included. Browser
+modules are obfuscated but remain technically inspectable.
 
 Third-party components remain subject to their
 respective licenses.
